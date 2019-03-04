@@ -1,0 +1,1 @@
+![](https://mail.yandex.ru/message_part/%D0%9A%D0%B0%D1%81%D1%81%D0%B0.png?_uid=167806773&name=%D0%9A%D0%B0%D1%81%D1%81%D0%B0.png&hid=1.2&ids=168040561096274565&no_disposition=y&exif_rotate=y)
